@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f4f4f4;
+}
+
+/* Navbar */
+
+.navbar {
+  background-color: black;
+  color: white;
+
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+/* Container */
+
+.container {
+  padding: 20px;
+}
+
+/* Dropdown */
+
+select {
+  padding: 10px;
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+/* Products */
+
+.products {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+}
+
+/* Card */
+
+.card {
+  background-color: white;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* QR */
+
+.qr {
+  width: 100px !important;
+  height: 100px !important;
+
+  margin-top: 10px;
+}
+
+/* Button */
+
+button {
+  background-color: blue;
+  color: white;
+
+  border: none;
+
+  padding: 10px 15px;
+
+  margin-top: 10px;
+
+  cursor: pointer;
+}
+
+/* Cart */
+
+.cart-card {
+  background-color: white;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+}
